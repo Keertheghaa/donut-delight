@@ -1,0 +1,48 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body.dark {
+    background-color: #1f2937;
+    color: white;
+}
+
+/* Sections */
+body.dark section {
+    background-color: #1f2937 !important;
+}
+
+/* White backgrounds */
+body.dark .bg-white {
+    background-color: #374151 !important;
+}
+
+/* Pink backgrounds */
+body.dark .bg-pink-50 {
+    background-color: #111827 !important;
+}
+
+/* Text */
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark label,
+body.dark span {
+    color: white !important;
+}
+
+/* Inputs */
+body.dark input,
+body.dark textarea,
+body.dark select {
+    background-color: #374151;
+    color: white;
+    border-color: #6b7280;
+}
+
+/* Input placeholder */
+body.dark input::placeholder,
+body.dark textarea::placeholder {
+    color: #d1d5db;
+}

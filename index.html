@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donut Delight</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="bg-pink-600 text-white px-6 py-4">
+
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+
+            <!-- Logo -->
+            <h1 class="text-2xl font-bold">
+                🍩 Donut Delight
+            </h1>
+
+            <!-- Navigation -->
+            <div class="flex flex-wrap items-center gap-5">
+
+                <a href="#home" class="hover:text-yellow-200">
+                    Home
+                </a>
+
+                <a href="#menu" class="hover:text-yellow-200">
+                    Menu
+                </a>
+
+                <a href="#combos" class="hover:text-yellow-200">
+                    Offers
+                </a>
+
+                <a href="#about" class="hover:text-yellow-200">
+                    About
+                </a>
+
+                <a href="#reviews" class="hover:text-yellow-200">
+                    Reviews
+                </a>
+
+                <a href="#location" class="hover:text-yellow-200">
+                    Location
+                </a>
+
+                <a href="#contact" class="hover:text-yellow-200">
+                    Contact
+                </a>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex items-center gap-3">
+
+                <button id="cartButton" class="text-xl">
+                    🛒
+                </button>
+
+                <button id="themeToggle" class="text-xl">
+                    🌙
+                </button>
+
+                <button id="directionToggle" class="text-xl">
+                    ↔️
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="bg-pink-50 min-h-[80vh] flex items-center">
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+            <!-- Hero Content -->
+
+            <div>
+
+                <p class="text-pink-600 font-semibold text-lg mb-3">
+                    Freshly Baked Every Day 🍩
+                </p>
+
+                <h2 class="text-5xl md:text-6xl font-bold text-gray-800 leading-tight">
+
+                    Delicious Donuts
+
+                    <span class="text-pink-600">
+                        Made With Love
+                    </span>
+
+                </h2>
+
+                <p class="text-gray-600 text-lg mt-6 max-w-lg">
+
+                    Enjoy freshly baked gourmet donuts with delicious
+                    flavors, premium toppings and irresistible sweetness.
+
+                </p>
+
+                <div class="mt-8 flex flex-wrap gap-4">
+
+                    <a href="#menu"
+                        class="bg-pink-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-pink-700">
+
+                        Order Now 🍩
+
+                    </a>
+
+                    <a href="#menu"
+                        class="border border-pink-600 text-pink-600 px-6 py-3 rounded-full font-semibold hover:bg-pink-100">
+
+                        Explore Menu
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Image -->
+
+            <div class="flex justify-center">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStUMODJq8Uo-zCme2ktM1dK2g6IBgjeImP5mi1NlPKAsYXbIMR-AHSCyg&s=10"
+                    alt="Delicious Donuts"
+                    class="w-full max-w-md rounded-3xl shadow-xl">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU ================= -->
+
+    <section id="menu" class="py-16 bg-white">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+
+            <div class="text-center mb-12">
+
+                <p class="text-pink-600 font-semibold">
+                    Our Special Donuts 🍩
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                    Choose Your Favorite
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    Freshly baked donuts with delicious flavors.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="max-w-xl mx-auto mb-6">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your favourite donut..."
+                    class="w-full px-5 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+            </div>
+
+
+            <!-- CATEGORY FILTER -->
+
+            <div class="flex flex-wrap justify-center gap-3 mb-6">
+
+                <button
+                    class="category-btn bg-pink-600 text-white px-5 py-2 rounded-full"
+                    data-category="All">
+
+                    All
+
+                </button>
+
+                <button
+                    class="category-btn bg-gray-100 text-gray-700 px-5 py-2 rounded-full hover:bg-pink-100"
+                    data-category="Chocolate">
+
+                    Chocolate
+
+                </button>
+
+                <button
+                    class="category-btn bg-gray-100 text-gray-700 px-5 py-2 rounded-full hover:bg-pink-100"
+                    data-category="Strawberry">
+
+                    Strawberry
+
+                </button>
+
+                <button
+                    class="category-btn bg-gray-100 text-gray-700 px-5 py-2 rounded-full hover:bg-pink-100"
+                    data-category="Oreo">
+
+                    Oreo
+
+                </button>
+
+                <button
+                    class="category-btn bg-gray-100 text-gray-700 px-5 py-2 rounded-full hover:bg-pink-100"
+                    data-category="Pistachio">
+
+                    Pistachio
+
+                </button>
+
+            </div>
+
+
+            <!-- PRICE FILTER -->
+
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-10">
+
+                <label class="font-semibold text-gray-700">
+                    Max Price:
+                </label>
+
+                <select
+                    id="priceFilter"
+                    class="px-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                    <option value="all">
+                        All Prices
+                    </option>
+
+                    <option value="100">
+                        Under ₹100
+                    </option>
+
+                    <option value="120">
+                        Under ₹120
+                    </option>
+
+                    <option value="150">
+                        Under ₹150
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT CARDS -->
+
+            <div
+                id="productContainer"
+                class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= COMBO PACKAGES ================= -->
+
+    <section id="combos" class="py-16 bg-pink-50">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-12">
+
+                <p class="text-pink-600 font-semibold">
+                    Sweet Deals 🎁
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                    Donut Combo Packages
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    More donuts, more happiness, more savings!
+                </p>
+
+            </div>
+
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Combo 1 -->
+
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition">
+
+                    <div class="text-5xl text-center">
+                        🍩
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-800 text-center mt-4">
+                        3 Donut Combo
+                    </h3>
+
+                    <p class="text-gray-500 text-center mt-2">
+                        Choose any 3 delicious donuts.
+                    </p>
+
+                    <p class="text-pink-600 text-2xl font-bold text-center mt-4">
+                        ₹250
+                    </p>
+
+                    <button
+                        onclick="addComboToCart('3 Donut Combo', 250)"
+                        class="w-full mt-5 bg-pink-600 text-white py-3 rounded-full hover:bg-pink-700">
+
+                        Add Combo
+
+                    </button>
+
+                </div>
+
+
+                <!-- Combo 2 -->
+
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition">
+
+                    <div class="text-5xl text-center">
+                        🍩🍩
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-800 text-center mt-4">
+                        6 Donut Party Box
+                    </h3>
+
+                    <p class="text-gray-500 text-center mt-2">
+                        Perfect for parties and celebrations.
+                    </p>
+
+                    <p class="text-pink-600 text-2xl font-bold text-center mt-4">
+                        ₹450
+                    </p>
+
+                    <button
+                        onclick="addComboToCart('6 Donut Party Box', 450)"
+                        class="w-full mt-5 bg-pink-600 text-white py-3 rounded-full hover:bg-pink-700">
+
+                        Add Combo
+
+                    </button>
+
+                </div>
+
+
+                <!-- Combo 3 -->
+
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition">
+
+                    <div class="text-5xl text-center">
+                        🎉
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-800 text-center mt-4">
+                        Family Combo
+                    </h3>
+
+                    <p class="text-gray-500 text-center mt-2">
+                        10 assorted donuts for the family.
+                    </p>
+
+                    <p class="text-pink-600 text-2xl font-bold text-center mt-4">
+                        ₹600
+                    </p>
+
+                    <button
+                        onclick="addComboToCart('Family Combo', 600)"
+                        class="w-full mt-5 bg-pink-600 text-white py-3 rounded-full hover:bg-pink-700">
+
+                        Add Combo
+
+                    </button>
+
+                </div>
+
+
+                <!-- Combo 4 -->
+
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition">
+
+                    <div class="text-5xl text-center">
+                        ⭐
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-800 text-center mt-4">
+                        Premium Box
+                    </h3>
+
+                    <p class="text-gray-500 text-center mt-2">
+                        12 premium gourmet donuts.
+                    </p>
+
+                    <p class="text-pink-600 text-2xl font-bold text-center mt-4">
+                        ₹750
+                    </p>
+
+                    <button
+                        onclick="addComboToCart('Premium Box', 750)"
+                        class="w-full mt-5 bg-pink-600 text-white py-3 rounded-full hover:bg-pink-700">
+
+                        Add Combo
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ORDER FORM ================= -->
+
+    <section id="order" class="py-16 bg-white">
+
+        <div class="max-w-4xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+
+                <p class="text-pink-600 font-semibold">
+                    Place Your Order 🍩
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                    Book Your Donuts
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    Choose your preferred date and time for pickup.
+                </p>
+
+            </div>
+
+
+            <form
+                id="orderForm"
+                class="bg-pink-50 p-6 md:p-10 rounded-2xl shadow-md">
+
+
+                <!-- NAME -->
+
+                <div class="mb-5">
+
+                    <label class="block font-semibold text-gray-700 mb-2">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your name"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                    <p id="nameError" class="text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="mb-5">
+
+                    <label class="block font-semibold text-gray-700 mb-2">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                    <p id="emailError" class="text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="mb-5">
+
+                    <label class="block font-semibold text-gray-700 mb-2">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="Enter your phone number"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                    <p id="phoneError" class="text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+
+                <!-- ADDRESS -->
+
+                <div class="mb-5">
+
+                    <label class="block font-semibold text-gray-700 mb-2">
+                        Address
+                    </label>
+
+                    <textarea
+                        id="customerAddress"
+                        rows="3"
+                        placeholder="Enter your address"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+
+                    <p id="addressError" class="text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+
+                <!-- DATE + TIME -->
+
+                <div class="grid md:grid-cols-2 gap-5 mb-5">
+
+                    <div>
+
+                        <label class="block font-semibold text-gray-700 mb-2">
+                            Pickup Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="orderDate"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                        <p id="dateError" class="text-red-500 text-sm mt-1"></p>
+
+                    </div>
+
+
+                    <div>
+
+                        <label class="block font-semibold text-gray-700 mb-2">
+                            Pickup Time
+                        </label>
+
+                        <input
+                            type="time"
+                            id="orderTime"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                        <p id="timeError" class="text-red-500 text-sm mt-1"></p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NOTES -->
+
+                <div class="mb-6">
+
+                    <label class="block font-semibold text-gray-700 mb-2">
+                        Special Instructions
+                    </label>
+
+                    <textarea
+                        id="orderNotes"
+                        rows="3"
+                        placeholder="Any special requests?"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="w-full bg-pink-600 text-white py-3 rounded-full font-semibold hover:bg-pink-700">
+
+                    Place Order 🍩
+
+                </button>
+
+
+                <p
+                    id="orderSuccess"
+                    class="text-green-600 text-center font-semibold mt-4">
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ORDER SUMMARY ================= -->
+
+    <section
+        id="orderSummarySection"
+        class="py-16 bg-white hidden">
+
+        <div class="max-w-3xl mx-auto px-6">
+
+            <div class="bg-pink-50 rounded-2xl shadow-md p-6 md:p-10">
+
+                <div class="text-center mb-8">
+
+                    <div class="text-5xl">
+                        🎉
+                    </div>
+
+                    <h2 class="text-3xl font-bold text-gray-800 mt-4">
+                        Order Confirmed!
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Thank you for ordering from Donut Delight ❤️
+                    </p>
+
+                </div>
+
+
+                <!-- ORDER ID -->
+
+                <div class="bg-white rounded-xl p-4 mb-6 text-center">
+
+                    <p class="text-gray-500">
+                        Order ID
+                    </p>
+
+                    <p
+                        id="summaryOrderId"
+                        class="text-xl font-bold text-pink-600">
+                    </p>
+
+                </div>
+
+
+                <!-- CUSTOMER DETAILS -->
+
+                <div class="mb-6">
+
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Customer Details
+                    </h3>
+
+                    <div class="space-y-2">
+
+                        <p>
+                            <strong>Name:</strong>
+                            <span id="summaryName"></span>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <span id="summaryEmail"></span>
+                        </p>
+
+                        <p>
+                            <strong>Phone:</strong>
+                            <span id="summaryPhone"></span>
+                        </p>
+
+                        <p>
+                            <strong>Address:</strong>
+                            <span id="summaryAddress"></span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PICKUP DETAILS -->
+
+                <div class="mb-6">
+
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Pickup Details
+                    </h3>
+
+                    <div class="space-y-2">
+
+                        <p>
+                            <strong>Date:</strong>
+                            <span id="summaryDate"></span>
+                        </p>
+
+                        <p>
+                            <strong>Time:</strong>
+                            <span id="summaryTime"></span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORDERED ITEMS -->
+
+                <div class="mb-6">
+
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Ordered Items
+                    </h3>
+
+                    <div
+                        id="summaryItems"
+                        class="space-y-3">
+                    </div>
+
+                </div>
+
+
+                <!-- NOTES -->
+
+                <div class="mb-6">
+
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Special Instructions
+                    </h3>
+
+                    <p
+                        id="summaryNotes"
+                        class="bg-white p-4 rounded-xl text-gray-600">
+                    </p>
+
+                </div>
+
+
+                <!-- SUBTOTAL -->
+
+                <div class="border-t pt-5 mb-4">
+
+                    <div class="flex justify-between items-center">
+
+                        <h3 class="text-lg font-semibold">
+                            Subtotal
+                        </h3>
+
+                        <span
+                            id="summarySubtotal"
+                            class="text-lg font-semibold text-gray-700">
+                            ₹0
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TOTAL -->
+
+                <div class="border-t pt-5">
+
+                    <div class="flex justify-between items-center">
+
+                        <h3 class="text-xl font-bold">
+                            Total Amount
+                        </h3>
+
+                        <span
+                            id="summaryTotal"
+                            class="text-2xl font-bold text-pink-600">
+                            ₹0
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CART ================= -->
+
+    <section id="cartSection" class="py-16 bg-pink-50">
+
+        <div class="max-w-4xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">
+                🛒 Your Cart
+            </h2>
+
+            <div
+                id="cartContainer"
+                class="space-y-4">
+
+            </div>
+
+
+            <div class="mt-8 bg-white p-6 rounded-2xl shadow-md">
+
+                <div class="flex justify-between items-center">
+
+                    <h3 class="text-xl font-bold">
+                        Total:
+                    </h3>
+
+                    <span
+                        id="cartTotal"
+                        class="text-2xl font-bold text-pink-600">
+                        ₹0
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFFERS ================= -->
+
+    <section id="offers" class="py-16 bg-white">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+
+                <p class="text-pink-600 font-semibold">
+                    Special Offers 🎁
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                    Today's Best Offers
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    Grab these delicious deals before they are gone!
+                </p>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="bg-pink-50 p-6 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl">
+                        🍩
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-4">
+                        Buy 2 Get 1 Free
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Buy any two donuts and get one donut free.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-pink-50 p-6 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl">
+                        🎉
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-4">
+                        Weekend Special
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Get 15% off on weekend orders.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-pink-50 p-6 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl">
+                        ⭐
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-4">
+                        Premium Collection
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Enjoy our premium gourmet donut collection.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section id="reviews" class="py-16 bg-pink-50">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+
+                <p class="text-pink-600 font-semibold">
+                    Customer Reviews ❤️
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800">
+                    What Our Customers Say
+                </h2>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+
+                    <p class="text-yellow-500 text-xl">
+                        ★★★★★
+                    </p>
+
+                    <p class="text-gray-600 mt-4">
+                        "The donuts were fresh, soft and really delicious!"
+                    </p>
+
+                    <h3 class="font-bold mt-4">
+                        Priya
+                    </h3>
+
+                </div>
+
+
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+
+                    <p class="text-yellow-500 text-xl">
+                        ★★★★★
+                    </p>
+
+                    <p class="text-gray-600 mt-4">
+                        "Amazing taste and beautiful packaging."
+                    </p>
+
+                    <h3 class="font-bold mt-4">
+                        Rahul
+                    </h3>
+
+                </div>
+
+
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+
+                    <p class="text-yellow-500 text-xl">
+                        ★★★★★
+                    </p>
+
+                    <p class="text-gray-600 mt-4">
+                        "The combo packages are really worth the price!"
+                    </p>
+
+                    <h3 class="font-bold mt-4">
+                        Mugi
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="py-16 bg-white">
+
+        <div class="max-w-5xl mx-auto px-6 text-center">
+
+            <p class="text-pink-600 font-semibold">
+                About Us 🍩
+            </p>
+
+            <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                Welcome to Donut Delight
+            </h2>
+
+            <p class="text-gray-600 text-lg mt-6 leading-relaxed">
+
+                Donut Delight is a gourmet donut bakery serving
+                freshly baked donuts made with premium ingredients.
+                From classic chocolate flavors to delicious
+                strawberry, Oreo and pistachio creations,
+                we make every donut with love.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOCATION ================= -->
+
+    <section id="location" class="py-16 bg-pink-50">
+
+        <div class="max-w-5xl mx-auto px-6 text-center">
+
+            <p class="text-pink-600 font-semibold">
+                Visit Us 📍
+            </p>
+
+            <h2 class="text-4xl font-bold text-gray-800 mt-2">
+                Our Location
+            </h2>
+
+            <div class="mt-8 bg-white rounded-2xl shadow-md p-8">
+
+                <p class="text-gray-700 text-lg">
+                    📍 Donut Delight Bakery
+                </p>
+
+                <p class="text-gray-600 mt-2">
+                    Chennai, Tamil Nadu, India
+                </p>
+
+                <p class="text-gray-600 mt-2">
+                    🕘 Monday - Sunday: 9:00 AM - 9:00 PM
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="py-16 bg-white">
+
+        <div class="max-w-4xl mx-auto px-6">
+
+            <div class="text-center mb-8">
+
+                <p class="text-pink-600 font-semibold">
+                    Get In Touch 📞
+                </p>
+
+                <h2 class="text-4xl font-bold text-gray-800">
+                    Contact Us
+                </h2>
+
+            </div>
+
+
+            <div class="bg-pink-50 p-8 rounded-2xl shadow-md text-center">
+
+                <p class="text-gray-700 text-lg mb-4">
+                    📞 Phone: +91 98765 43210
+                </p>
+
+                <p class="text-gray-700 text-lg mb-4">
+                    📧 Email: donutdelight@gmail.com
+                </p>
+
+                <p class="text-gray-700 text-lg">
+                    📍 Chennai, Tamil Nadu
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-pink-600 text-white py-8">
+
+        <div class="text-center">
+
+            <h2 class="text-2xl font-bold">
+                🍩 Donut Delight
+            </h2>
+
+            <p class="mt-2">
+                Fresh donuts made with love ❤️
+            </p>
+
+            <div class="flex justify-center gap-6 mt-4">
+
+                <a href="#home" class="hover:text-yellow-200">
+                    Home
+                </a>
+
+                <a href="#menu" class="hover:text-yellow-200">
+                    Menu
+                </a>
+
+                <a href="#about" class="hover:text-yellow-200">
+                    About
+                </a>
+
+                <a href="#contact" class="hover:text-yellow-200">
+                    Contact
+                </a>
+
+            </div>
+
+            <p class="mt-5 text-sm">
+                © 2026 Donut Delight. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= IMAGE PREVIEW MODAL ================= -->
+
+    <div
+        id="imageModal"
+        class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 px-4">
+
+        <div class="bg-white rounded-2xl p-4 max-w-lg w-full relative">
+
+            <!-- Close -->
+
+            <button
+                onclick="closeImagePreview()"
+                class="absolute top-3 right-3 bg-pink-600 text-white w-8 h-8 rounded-full">
+
+                ✕
+
+            </button>
+
+
+            <!-- Preview Image -->
+
+            <img
+                id="previewImage"
+                src=""
+                alt=""
+                class="w-full rounded-xl">
+
+
+            <!-- Product Name -->
+
+            <h3
+                id="previewName"
+                class="text-2xl font-bold text-center mt-4">
+
+            </h3>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
